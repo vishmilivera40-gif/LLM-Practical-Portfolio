@@ -1,2 +1,11 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+rag_env/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+sentiment labelled sentences/
+chroma_db/
+Lab-05-RAG-Pipeline/data/
+memory.db
+credentials.json
+token.json
+.env
